@@ -93,4 +93,10 @@ Mumbai, India · Open to opportunities
 
 <img src="assets/activity.svg" width="100%" alt="Graph of my public GitHub contributions over the last year">
 
+## Let's connect
+
+I'm open to internships, research collaborations and ambitious product ideas.
+
+**[Connect with me on LinkedIn](https://www.linkedin.com/in/riya-pataskar-8550a1262/)**
+
 <p align="center"><b>Think. Build. Experiment. Repeat.</b></p>
