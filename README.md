@@ -60,6 +60,21 @@ Mumbai, India · Open to opportunities
 
 ## Technical toolkit
 
+<p>
+  <img src="assets/icons/python.svg" width="48" height="48" alt="Python" title="Python">
+  <img src="assets/icons/typescript.svg" width="48" height="48" alt="TypeScript" title="TypeScript">
+  <img src="assets/icons/javascript.svg" width="48" height="48" alt="JavaScript" title="JavaScript">
+  <img src="assets/icons/react.svg" width="48" height="48" alt="React" title="React">
+  <img src="assets/icons/nextdotjs.svg" width="48" height="48" alt="Next.js" title="Next.js">
+  <img src="assets/icons/tailwindcss.svg" width="48" height="48" alt="Tailwind CSS" title="Tailwind CSS">
+  <img src="assets/icons/fastapi.svg" width="48" height="48" alt="FastAPI" title="FastAPI">
+  <img src="assets/icons/flask.svg" width="48" height="48" alt="Flask" title="Flask">
+  <img src="assets/icons/nodedotjs.svg" width="48" height="48" alt="Node.js" title="Node.js">
+  <img src="assets/icons/googlegemini.svg" width="48" height="48" alt="Gemini" title="Gemini">
+  <img src="assets/icons/gsap.svg" width="48" height="48" alt="GSAP" title="GSAP">
+  <img src="assets/icons/git.svg" width="48" height="48" alt="Git" title="Git">
+</p>
+
 | Area | Technologies |
 |:--|:--|
 | **Languages** | Python, TypeScript, JavaScript |
