@@ -73,8 +73,10 @@ A live campus map for booking rooms, with a conflict engine that explains its de
 
 <p>
   <img src="assets/award.svg" width="49%" alt="Second Prize, Bid To Build Hackathon">
-  <img src="assets/shortlist.svg" width="49%" alt="Shortlisted for Round 1, INNOVATE INDIA Hackathon 2026, presenting ZIA">
+  <img src="assets/configure.svg" width="49%" alt="6th Place, Configure 2026 Mobility Hackathon, with LiveLane">
 </p>
+
+<img src="assets/shortlist.svg" width="100%" alt="Shortlisted for Round 1, INNOVATE INDIA Hackathon 2026, presenting ZIA">
 
 ## GitHub activity
 
