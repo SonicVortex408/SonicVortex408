@@ -1,10 +1,12 @@
-<img src="assets/hero.svg" width="100%" alt="SonicVortex408. Hello, I'm a builder of intelligent things.">
+<a href="https://riya-pataskar.vercel.app"><img src="assets/hero.svg" width="100%" alt="SonicVortex408. Hello, I'm a builder of intelligent things."></a>
 
 **AI Engineer & Product Developer in the making · Computer Engineering Student · Aspiring Entrepreneur**
 
 I'm Riya Pataskar. I build intelligent applications at the intersection of artificial intelligence, human-computer interaction and product innovation, and I like taking an ambitious idea all the way to a working product.
 
 Mumbai, India · Open to opportunities
+
+<a href="https://riya-pataskar.vercel.app"><img src="assets/btn-portfolio.svg" height="48" alt="Explore my portfolio"></a>
 
 ## Current focus
 
@@ -89,6 +91,7 @@ A live campus map for booking rooms, with a conflict engine that explains its de
 I'm open to internships, research collaborations and ambitious product ideas.
 
 <p>
+  <a href="https://riya-pataskar.vercel.app"><img src="assets/btn-portfolio.svg" height="48" alt="Explore my portfolio"></a>
   <a href="https://www.linkedin.com/in/riya-pataskar-8550a1262/"><img src="assets/btn-linkedin.svg" height="48" alt="LinkedIn"></a>
   <a href="mailto:riyapataskar@gmail.com"><img src="assets/btn-email.svg" height="48" alt="Email me"></a>
 </p>
