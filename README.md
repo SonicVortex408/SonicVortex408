@@ -1,4 +1,4 @@
-<a href="https://riya-pataskar.vercel.app"><img src="assets/hero.svg" width="100%" alt="SonicVortex408. Hello, I'm a builder of intelligent things."></a>
+<a href="https://riya-pataskar.vercel.app"><img src="assets/hero.svg" width="100%" alt="Riya Pataskar. Hello, I'm a builder of intelligent things."></a>
 
 **AI Engineer & Product Developer in the making · Computer Engineering Student · Aspiring Entrepreneur**
 
