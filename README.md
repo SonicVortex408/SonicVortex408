@@ -97,6 +97,6 @@ Mumbai, India · Open to opportunities
 
 I'm open to internships, research collaborations and ambitious product ideas.
 
-**[Connect with me on LinkedIn](https://www.linkedin.com/in/riya-pataskar-8550a1262/)**
+**[LinkedIn](https://www.linkedin.com/in/riya-pataskar-8550a1262/)** · **[riyapataskar@gmail.com](mailto:riyapataskar@gmail.com)**
 
 <p align="center"><b>Think. Build. Experiment. Repeat.</b></p>
